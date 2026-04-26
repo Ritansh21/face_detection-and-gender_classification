@@ -1,0 +1,32 @@
+# ===============================
+# Intelligent CCTV Security System
+# Python Version: 3.10.9
+# ===============================
+
+# Core
+numpy>=1.24.4
+scipy>=1.10.1
+
+# Computer Vision
+opencv-python>=4.8.0
+
+# Deep Learning
+torch>=2.0.1
+torchvision>=0.15.2
+
+# Face Recognition
+facenet-pytorch>=2.5.3
+
+# Face Detection + Gender
+insightface>=0.7.3
+onnxruntime>=1.17.3
+
+# Networking (Telegram Alerts)
+requests>=2.31.0
+
+# Web Framework
+flask==3.0.0
+flask-cors==4.0.0
+
+# Database
+pymongo>=4.0.0

@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual Environment
+venv/
+env/
+.venv/
+.env/
+
+# Model weights (large files)
+*.pt
+*.pth
+*.onnx
+*.pkl
+*.h5
+*.weights
+
+# InsightFace models
+models/
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Sensitive config / environment
+.env
+*.env
+config.ini
+secrets.py
+
+# Employee face data (private)
+Employees/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Telegram / API keys (if stored locally)
+telegram_config.py

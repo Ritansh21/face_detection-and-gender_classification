@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CCTV Face Recognition System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🔒 CCTV Security System</h1>
+            <div class="status-indicator">
+                <span id="statusDot" class="dot"></span>
+                <span id="statusText">Connecting...</span>
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="video-section">
+                <div class="video-container">
+                    <img id="videoFeed" src="" alt="Video Feed" />
+                    <div id="noFeed" class="no-feed">Waiting for camera feed...</div>
+                </div>
+                <div class="camera-controls">
+                    <button id="initCameraBtn" class="camera-btn">Initialize Camera</button>
+                    <select id="gridSelect" class="grid-select">
+                        <option value="1">1 Camera</option>
+                        <option value="2">2 Cameras</option>
+                        <option value="4">4 Cameras</option>
+                        <option value="6">6 Cameras</option>
+                        <option value="8">8 Cameras</option>
+                        <option value="10">10 Cameras</option>
+                    </select>
+                </div>
+                
+                <div class="detections-panel">
+                    <h2>Current Detections</h2>
+                    <div id="detectionsList" class="detections-list">
+                        <div class="no-detections">No detections</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar">
+                <div class="stats-card">
+                    <h3>System Statistics</h3>
+                    <div class="stat-item">
+                        <span class="stat-label">Known Faces:</span>
+                        <span id="knownFacesCount" class="stat-value">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Active Detections:</span>
+                        <span id="activeDetections" class="stat-value">0</span>
+                    </div>
+                </div>
+
+                <div class="alerts-card">
+                    <div class="alerts-header">
+                        <h3>🚨 Alerts</h3>
+                        <button id="clearAlerts" class="clear-btn">Clear</button>
+                    </div>
+                    <div id="alertsList" class="alerts-list">
+                        <div class="no-alerts">No alerts</div>
+                    </div>
+                </div>
+
+                <div class="employees-card stats-card" style="margin-top: 20px;">
+                    <div class="alerts-header">
+                        <h3>👥 Registered Employees</h3>
+                    </div>
+                    <div id="employeesList" class="employees-list">
+                        <div class="no-employees" style="text-align:center; color:#999; padding:20px; font-style:italic;">Loading...</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
